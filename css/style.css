@@ -1,0 +1,153 @@
+@font-face {
+    font-family: 'robotoblack';
+    src: url(../fonts/roboto-black-webfont.woff2) format('woff2'),
+         url(../fonts/roboto-black-webfont.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'robotobold';
+    src: url(../fonts/roboto-bold-webfont.woff2) format('woff2'),
+         url(../fonts/roboto-bold-webfont.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'robotolight';
+    src: url(../fonts/roboto-light-webfont.woff2) format('woff2'),
+         url(../fonts/roboto-light-webfont.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'robotomedium';
+    src: url(../fonts/roboto-medium-webfont.woff2) format('woff2'),
+         url(../fonts/roboto-medium-webfont.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'robotoregular';
+    src: url(../fonts/roboto-regular-webfont.woff2) format('woff2'),
+         url(../fonts/roboto-regular-webfont.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+html, body{
+    height: 100%;
+}
+.container{
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 100%;
+    height: auto !important;
+    width: 1200px;
+    margin: 0 auto;
+}
+header, footer{
+    background-color: aqua;
+}
+main{
+    background-color: lightblue;
+    flex-grow: 1;
+    flex-direction: row;
+    display: flex;
+}
+aside{
+    background-color: rgb(165, 168, 170);
+    width: 200px;
+}
+.logo{
+   text-align: center; 
+}
+.pictre{
+width: 40px;
+}
+h1{
+    text-align: center;
+    margin-top: 5px;
+}
+.menu div{
+    background-color: grey;
+    text-align: center;
+    padding: 10px 25px;
+    flex-grow: 1;
+    
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-family: Verdana, Tahoma, sans-serif;
+    text-transform: uppercase;
+}
+.menu a:hover{
+    color: gray;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: auto;
+    flex-wrap: wrap;
+    flex-basis: 0;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.icon{
+    width: 40px;
+}
+.address, .email, .tel{
+    text-align: center;
+}
+.flex-container{
+    display: flex;
+    width: 1200px;
+    height: 850px;
+    border: 0 solid lightblue;
+    background-color: lightblue;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+.flex-elem{
+    width: 350px;
+    height: 400px;
+    text-align: center;
+    border:5px solid aqua;
+    background-color: aqua;
+}
+.card-icon{
+    width: 150px;
+    margin-bottom: 5px;
+}
+.basket-button{
+    display: flex;
+    text-align: center;
+    background-color: grey;
+    border: 1px solid black;
+    width: 100px;
+    height: 35px;
+    align-items: center;
+    
+}
+.button-icon{
+    display: flex;
+    width: 30px;
+    height: 30px;
+    align-items: right;
+    margin-left: 20px;
+}
+button{
+    display: flex;
+    margin-left: 125px;
+    margin-top: 20px;
+}
